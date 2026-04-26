@@ -7,8 +7,7 @@
 function openApp() {
     const params = new URLSearchParams(window.location.search);
     const code = params.get("code") || "";
-
-    const appUrl = `heromts://heromtshost/stock/detail?code=${code}`;
+    const appUrl = `heromts://heromtshost?screen=1000&code={code})`;
     const storeUrl = "https://play.google.com/store/apps/details?id=com.your.app";
 
     let hidden = false;
